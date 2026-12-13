@@ -1,0 +1,19 @@
+estatistica;valor
+n palavras-chave;62,000
+positivas (b > 0);32,000
+negativas (b < 0);30,000
+nulas (b = 0);0,000
+mínimo;-0,865
+percentil 5;-0,294
+percentil 10;-0,181
+1º quartil;-0,089
+mediana;0,004
+média;-0,029
+3º quartil;0,063
+percentil 90;0,101
+percentil 95;0,152
+máximo;0,245
+desvio-padrão;0,171
+mediana de |b|;0,076
+percentil 75 de |b|;0,130
+percentil 90 de |b|;0,220

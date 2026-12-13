@@ -1,0 +1,19 @@
+estatistica;valor
+n palavras-chave;62,000
+aumentaram (dif > 0);30,000
+diminuíram (dif < 0);32,000
+iguais (dif = 0);0,000
+mínimo;-3,120
+percentil 5;-1,023
+percentil 10;-0,587
+1º quartil;-0,275
+mediana;-0,020
+média;-0,131
+3º quartil;0,195
+percentil 90;0,379
+percentil 95;0,439
+máximo;0,840
+desvio-padrão;0,612
+mediana de |dif|;0,220
+percentil 75 de |dif|;0,418
+percentil 90 de |dif|;0,608

@@ -1,0 +1,37 @@
+Tipo;Ano;Total do tipo;Com IA;% com IA
+Artigo de periódico;2015;1775069;410;0,02
+Artigo de periódico;2016;1818243;430;0,02
+Artigo de periódico;2017;1864329;670;0,04
+Artigo de periódico;2018;1964745;1112;0,06
+Artigo de periódico;2019;2136706;2347;0,11
+Artigo de periódico;2020;2338385;4116;0,18
+Artigo de periódico;2021;2540471;6451;0,25
+Artigo de periódico;2022;2645133;9050;0,34
+Artigo de periódico;2023;2608615;12537;0,48
+Artigo de periódico;2024;2766658;22110;0,80
+Artigo de periódico;2025;3025006;37812;1,25
+Artigo de periódico;2026;2759471;50053;1,81
+Artigo de evento;2015;428148;369;0,09
+Artigo de evento;2016;467905;421;0,09
+Artigo de evento;2017;516703;670;0,13
+Artigo de evento;2018;534669;1220;0,23
+Artigo de evento;2019;565964;2196;0,39
+Artigo de evento;2020;517755;3202;0,62
+Artigo de evento;2021;526878;4539;0,86
+Artigo de evento;2022;507409;5644;1,11
+Artigo de evento;2023;582546;9775;1,68
+Artigo de evento;2024;624292;20124;3,22
+Artigo de evento;2025;662680;34518;5,21
+Artigo de evento;2026;345281;27566;7,98
+Revisão;2015;133987;37;0,03
+Revisão;2016;150752;43;0,03
+Revisão;2017;160569;79;0,05
+Revisão;2018;163156;196;0,12
+Revisão;2019;170150;425;0,25
+Revisão;2020;203455;925;0,45
+Revisão;2021;238936;1462;0,61
+Revisão;2022;228827;2027;0,89
+Revisão;2023;221759;2770;1,25
+Revisão;2024;233083;4338;1,86
+Revisão;2025;261739;7971;3,05
+Revisão;2026;250556;10700;4,27

@@ -1,0 +1,64 @@
+keyword;pct_geral;pct_2020;pct_2021;pct_2022;pct_2023;pct_2024;pct_2025;pct_2020_2022;pct_2023_2025;dif_pp;tendencia_pp_ano;tendencia;faixa_tendencia;faixa_diferenca
+n_artigos;12562,00;724,00;835,00;1213,00;1538,00;3009,00;5243,00;2772,00;9790,00;NA;NA;NA;NA;NA
+industry 4.0;2,29;4,42;3,11;4,20;2,73;1,89;1,53;3,93;1,83;-2,10;-0,560;negativa;Queda forte;Queda forte
+big data;2,22;4,83;5,03;4,29;2,67;1,76;1,07;4,65;1,53;-3,12;-0,865;negativa;Queda forte;Queda forte
+internet of things;2,11;3,04;3,35;2,56;2,21;2,16;1,62;2,92;1,88;-1,04;-0,315;negativa;Queda forte;Queda forte
+digital transformation;1,87;1,66;1,32;1,73;1,89;1,26;2,37;1,59;1,95;0,36;0,101;positiva;Alta;Alta forte
+sustainability;1,78;0,55;1,44;1,73;1,43;1,76;2,14;1,33;1,91;0,58;0,245;positiva;Alta forte;Alta forte
+blockchain;1,75;2,07;1,32;2,39;2,02;1,79;1,53;1,98;1,69;-0,29;-0,048;negativa;Estável;Queda forte
+automation;1,49;1,66;1,92;1,90;1,37;1,66;1,24;1,84;1,39;-0,45;-0,097;negativa;Queda;Queda forte
+innovation;1,28;0,55;0,72;1,07;1,69;1,16;1,47;0,83;1,41;0,58;0,187;positiva;Alta;Alta forte
+healthcare;1,16;0,41;1,08;0,99;1,95;1,50;0,90;0,87;1,25;0,38;0,132;positiva;Alta;Alta forte
+ethics;1,06;1,80;1,68;1,15;1,04;1,26;0,72;1,48;0,94;-0,54;-0,192;negativa;Queda;Queda forte
+iot;1,04;1,80;1,20;1,57;1,11;0,96;0,82;1,52;0,91;-0,61;-0,173;negativa;Queda;Queda forte
+digital twin;1,00;0,55;0,96;1,07;1,37;0,93;0,99;0,90;1,03;0,13;0,069;positiva;Alta;Alta
+technology;0,92;1,10;0,60;1,07;1,11;0,93;0,84;0,94;0,91;-0,03;-0,009;negativa;Estável;Estável
+higher education;0,88;0,14;0,36;0,16;0,65;0,96;1,24;0,22;1,06;0,84;0,223;positiva;Alta forte;Alta forte
+education;0,87;0,55;0,60;0,58;0,91;1,26;0,78;0,58;0,95;0,37;0,099;positiva;Alta;Alta forte
+covid-19;0,86;0,55;3,23;2,23;1,24;0,63;0,23;2,09;0,51;-1,58;-0,298;negativa;Queda forte;Queda forte
+robotics;0,83;1,66;1,56;1,07;0,78;0,80;0,57;1,37;0,67;-0,70;-0,228;negativa;Queda forte;Queda forte
+decision-making;0,81;0,55;0,72;0,66;0,78;1,06;0,76;0,65;0,86;0,21;0,063;positiva;Alta;Alta forte
+optimization;0,80;0,69;1,20;0,74;0,72;0,93;0,71;0,87;0,78;-0,09;-0,021;negativa;Estável;Queda
+smart manufacturing;0,80;1,38;1,08;0,66;1,11;0,80;0,61;0,97;0,75;-0,22;-0,121;negativa;Queda;Queda forte
+cybersecurity;0,79;0,69;0,48;0,33;0,72;0,96;0,88;0,47;0,88;0,41;0,079;positiva;Alta;Alta forte
+knowledge management;0,76;1,24;0,60;0,66;0,59;0,83;0,76;0,79;0,76;-0,03;-0,051;negativa;Queda;Estável
+supply chain;0,72;0,14;0,24;0,66;0,65;0,86;0,84;0,40;0,82;0,42;0,153;positiva;Alta;Alta forte
+manufacturing;0,71;0,55;1,32;0,99;0,91;0,76;0,48;0,97;0,63;-0,34;-0,060;negativa;Queda;Queda forte
+internet of things (iot);0,66;0,28;0,84;0,58;0,65;0,83;0,61;0,58;0,68;0,10;0,049;positiva;Estável;Alta
+supply chain management;0,66;0,41;0,84;0,91;0,59;0,76;0,57;0,76;0,63;-0,13;0,007;positiva;Estável;Queda
+cloud computing;0,65;0,55;0,96;0,91;0,98;0,56;0,51;0,83;0,60;-0,23;-0,037;negativa;Estável;Queda forte
+trust;0,65;0,00;0,72;0,82;0,46;0,60;0,78;0,58;0,67;0,09;0,091;positiva;Alta;Alta
+digitalization;0,64;1,24;1,32;0,82;0,65;0,56;0,46;1,08;0,52;-0,56;-0,182;negativa;Queda;Queda forte
+additive manufacturing;0,62;0,83;1,44;0,99;0,39;0,53;0,50;1,08;0,49;-0,59;-0,142;negativa;Queda;Queda forte
+predictive maintenance;0,60;0,83;1,44;0,58;0,46;0,50;0,55;0,90;0,52;-0,38;-0,123;negativa;Queda;Queda forte
+industry 5.0;0,60;0,14;0,12;0,41;0,26;0,63;0,86;0,25;0,69;0,44;0,142;positiva;Alta;Alta forte
+technology adoption;0,58;0,41;0,24;0,41;0,72;0,47;0,72;0,36;0,64;0,28;0,072;positiva;Alta;Alta forte
+decision making;0,57;1,38;0,48;0,82;0,46;0,47;0,51;0,87;0,49;-0,38;-0,135;negativa;Queda;Queda forte
+data analytics;0,54;0,55;0,36;0,74;0,85;0,47;0,48;0,58;0,53;-0,05;0,001;positiva;Estável;Estável
+human resource management;0,54;0,69;0,36;0,25;0,52;0,53;0,63;0,40;0,58;0,18;0,014;positiva;Estável;Alta
+sustainable development;0,53;0,14;0,36;0,33;0,20;0,56;0,74;0,29;0,60;0,31;0,100;positiva;Alta;Alta forte
+marketing;0,53;0,83;0,84;0,49;0,65;0,53;0,40;0,69;0,48;-0,21;-0,083;negativa;Queda;Queda forte
+risk management;0,49;0,41;0,36;0,41;0,26;0,43;0,65;0,40;0,52;0,12;0,035;positiva;Estável;Alta
+virtual reality;0,49;0,41;0,00;0,49;0,65;0,66;0,42;0,32;0,53;0,21;0,062;positiva;Alta;Alta forte
+fintech;0,48;0,55;0,36;0,33;0,59;0,53;0,46;0,40;0,50;0,10;0,009;positiva;Estável;Alta
+anomaly detection;0,47;0,00;0,84;0,25;0,39;0,47;0,55;0,36;0,50;0,14;0,051;positiva;Alta;Alta
+big data analytics;0,47;0,28;0,96;0,58;0,46;0,53;0,36;0,61;0,43;-0,18;-0,028;negativa;Estável;Queda
+project management;0,47;0,28;0,24;0,66;0,33;0,40;0,57;0,43;0,48;0,05;0,046;positiva;Estável;Estável
+data science;0,46;0,83;0,48;0,91;0,59;0,43;0,29;0,76;0,38;-0,38;-0,091;negativa;Queda;Queda forte
+social media;0,45;0,00;0,36;0,41;0,59;0,50;0,46;0,29;0,49;0,20;0,082;positiva;Alta;Alta
+augmented reality;0,44;0,97;0,60;0,41;0,52;0,33;0,38;0,61;0,39;-0,22;-0,103;negativa;Queda;Queda forte
+data-driven engineering;0,43;0,28;0,12;0,66;1,11;0,43;0,25;0,40;0,44;0,04;0,035;positiva;Estável;Estável
+edge computing;0,43;0,55;0,48;0,58;0,46;0,37;0,40;0,54;0,40;-0,14;-0,035;negativa;Estável;Queda
+renewable energy;0,42;0,14;0,84;0,33;0,39;0,43;0,42;0,43;0,42;-0,01;0,007;positiva;Estável;Estável
+security;0,42;0,41;0,36;0,66;0,46;0,40;0,38;0,51;0,40;-0,11;-0,007;negativa;Estável;Queda
+algorithms;0,41;0,83;0,36;0,99;0,39;0,43;0,23;0,76;0,32;-0,44;-0,097;negativa;Queda;Queda forte
+entrepreneurship;0,41;0,28;0,24;0,49;0,26;0,43;0,48;0,36;0,43;0,07;0,038;positiva;Estável;Alta
+digital twins;0,41;0,00;0,24;0,16;0,52;0,27;0,59;0,14;0,48;0,34;0,097;positiva;Alta;Alta forte
+circular economy;0,40;0,14;0,24;0,41;0,20;0,40;0,51;0,29;0,43;0,14;0,061;positiva;Alta;Alta
+challenges;0,39;0,41;0,36;0,33;0,72;0,40;0,31;0,36;0,40;0,04;-0,001;negativa;Estável;Estável
+e-commerce;0,39;0,14;0,24;0,41;0,26;0,37;0,50;0,29;0,42;0,13;0,058;positiva;Alta;Alta
+creativity;0,38;0,41;0,12;0,25;0,39;0,43;0,42;0,25;0,42;0,17;0,032;positiva;Estável;Alta
+customer experience;0,38;0,28;0,84;0,41;0,26;0,37;0,36;0,51;0,35;-0,16;-0,033;negativa;Estável;Queda
+forecasting;0,37;0,41;0,72;0,49;0,65;0,40;0,19;0,54;0,33;-0,21;-0,055;negativa;Queda;Queda forte
+management;0,37;0,28;0,24;0,16;0,59;0,43;0,36;0,22;0,42;0,20;0,041;positiva;Estável;Alta
+privacy;0,37;0,69;0,60;0,41;0,52;0,27;0,29;0,54;0,32;-0,22;-0,083;negativa;Queda;Queda forte

@@ -1,0 +1,102 @@
+posicao;keyword;grafia_mais_comum;artigos;pct_artigos
+1;machine learning;Machine learning;1651;13,14
+2;artificial intelligence (ai);Artificial intelligence (AI);902;7,18
+3;deep learning;Deep learning;678;5,40
+4;large language models;Large Language Models;589;4,69
+5;chatgpt;ChatGPT;339;2,70
+6;industry 4.0;Industry 4.0;288;2,29
+7;big data;Big data;279;2,22
+8;ai;AI;275;2,19
+9;internet of things;Internet of Things;265;2,11
+10;digital transformation;Digital transformation;235;1,87
+11;natural language processing;Natural Language Processing;231;1,84
+12;explainable artificial intelligence;Explainable artificial intelligence;230;1,83
+13;sustainability;Sustainability;224;1,78
+14;blockchain;Blockchain;220;1,75
+15;generative artificial intelligence;Generative artificial intelligence;214;1,70
+16;automation;Automation;187;1,49
+17;innovation;Innovation;161;1,28
+18;healthcare;Healthcare;146;1,16
+19;neural networks;Neural networks;138;1,10
+20;ethics;Ethics;133;1,06
+21;iot;IoT;131;1,04
+22;computer vision;Computer Vision;130;1,03
+23;machine learning (ml);Machine Learning (ML);129;1,03
+24;bibliometric analysis;Bibliometric analysis;127;1,01
+25;digital twin;Digital twin;126;1,00
+26;large language models (llms);Large Language Models (LLMs);118;0,94
+27;technology;Technology;115;0,92
+28;higher education;higher education;110;0,88
+29;education;Education;109;0,87
+30;covid-19;COVID-19;108;0,86
+31;chatbot;Chatbot;105;0,84
+32;robotics;Robotics;104;0,83
+33;decision-making;Decision-making;102;0,81
+34;chatbots;Chatbots;100;0,80
+35;optimization;Optimization;100;0,80
+36;smart manufacturing;Smart manufacturing;100;0,80
+37;cybersecurity;Cybersecurity;99;0,79
+38;knowledge management;Knowledge management;96;0,76
+39;reinforcement learning;Reinforcement Learning;96;0,76
+40;systematic literature review;systematic literature review;96;0,76
+41;supply chain;supply chain;91;0,72
+42;manufacturing;Manufacturing;89;0,71
+43;predictive analytics;Predictive Analytics;85;0,68
+44;internet of things (iot);Internet of Things (IoT);83;0,66
+45;machine learning for engineering applications;machine learning for engineering applications;83;0,66
+46;supply chain management;supply chain management;83;0,66
+47;cloud computing;Cloud computing;82;0,65
+48;trust;Trust;82;0,65
+49;digitalization;Digitalization;81;0,64
+50;neural network;Neural network;79;0,63
+51;additive manufacturing;Additive manufacturing;78;0,62
+52;prompt engineering;prompt engineering;78;0,62
+53;predictive maintenance;Predictive maintenance;76;0,60
+54;industry 5.0;Industry 5.0;75;0,60
+55;technology adoption;Technology adoption;73;0,58
+56;decision making;decision making;72;0,57
+57;natural language processing (nlp);Natural Language Processing (NLP);71;0,57
+58;data analytics;Data Analytics;68;0,54
+59;explainable artificial intelligence (xai);Explainable Artificial Intelligence (XAI);68;0,54
+60;human resource management;Human Resource Management;68;0,54
+61;sustainable development;Sustainable development;67;0,53
+62;marketing;Marketing;66;0,53
+63;classification;Classification;64;0,51
+64;sentiment analysis;Sentiment Analysis;64;0,51
+65;convolutional neural network;Convolutional neural network;63;0,50
+66;literature review;Literature review;62;0,49
+67;risk management;risk management;62;0,49
+68;knowledge graph;Knowledge Graph;61;0,49
+69;virtual reality;virtual reality;61;0,49
+70;fintech;FinTech;60;0,48
+71;anomaly detection;anomaly detection;59;0,47
+72;artificial neural network;Artificial neural network;59;0,47
+73;big data analytics;Big data analytics;59;0,47
+74;prediction;Prediction;59;0,47
+75;project management;Project management;59;0,47
+76;data science;Data science;58;0,46
+77;image processing;Image processing;57;0,45
+78;social media;Social media;56;0,45
+79;augmented reality;augmented reality;55;0,44
+80;data mining;Data mining;55;0,44
+81;data-driven engineering;data-driven engineering;54;0,43
+82;edge computing;Edge computing;54;0,43
+83;large language model (llm);Large Language Model (LLM);54;0,43
+84;convolutional neural networks;Convolutional Neural Networks;53;0,42
+85;renewable energy;Renewable energy;53;0,42
+86;security;Security;53;0,42
+87;algorithms;Algorithms;52;0,41
+88;entrepreneurship;Entrepreneurship;52;0,41
+89;digital twins;Digital Twins;51;0,41
+90;random forest;Random Forest;51;0,41
+91;circular economy;Circular economy;50;0,40
+92;transfer learning;Transfer learning;50;0,40
+93;challenges;Challenges;49;0,39
+94;e-commerce;e-commerce;49;0,39
+95;creativity;creativity;48;0,38
+96;customer experience;Customer experience;48;0,38
+97;forecasting;Forecasting;47;0,37
+98;genai;GenAI;47;0,37
+99;management;Management;47;0,37
+100;privacy;Privacy;46;0,37
+101;systematic review;Systematic review;46;0,37
